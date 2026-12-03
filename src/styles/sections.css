@@ -1,0 +1,53 @@
+/* (01) Intro / statement */
+.intro {
+  padding: clamp(5rem, 11vw, 10rem) var(--pad) clamp(4rem, 7vw, 7rem);
+  border-top: 2px solid var(--ink);
+}
+.statement {
+  max-width: 21em;
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2rem, 5.4vw, 6.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+.st__w { display: inline; }
+.st--red, .st--it, .st--blue { font-style: italic; font-weight: 400; }
+.st--red { color: var(--red); }
+.st--blue { color: var(--blue); }
+[data-theme='night'] .st--blue { color: #7a88ff; }
+.st__chip {
+  display: inline-block;
+  width: 0.82em;
+  height: 0.82em;
+  margin: 0 0.08em;
+  vertical-align: -0.06em;
+}
+.chip__svg { display: block; width: 100%; height: 100%; overflow: visible; }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin: clamp(4rem, 8vw, 8rem) 0 0;
+  padding: 1.5rem 0 0;
+  list-style: none;
+  border-top: 2px solid var(--ink);
+}
+.fact { display: flex; flex-direction: column; gap: 0.6rem; }
+.fact__num {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 8vw;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.fact__plus { font-style: italic; font-weight: 400; color: var(--red); padding-left: 0.04em; }
+.fact__label { color: var(--muted); font-size: 0.72rem; }
+
+@media (max-width: 700px) {
+  .facts { grid-template-columns: repeat(2, 1fr); row-gap: 2.5rem; }
+  .fact__num { font-size: 18vw; }
+}
