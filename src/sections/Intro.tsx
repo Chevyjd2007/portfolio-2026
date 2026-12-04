@@ -89,7 +89,7 @@ export default function Intro() {
         ))}
       </p>
 
-      <ul className="facts">
+      {/* <ul className="facts">
         {FACTS.map((f) => (
           <li key={f.label} className="fact" data-n={f.n}>
             <span className="sr-only">{f.n}{f.plus ? '+' : ''} {f.label}</span>
@@ -100,7 +100,7 @@ export default function Intro() {
             <span className="fact__label label" aria-hidden="true">{f.label}</span>
           </li>
         ))}
-      </ul>
+      </ul> */}
     </section>
   );
 }
