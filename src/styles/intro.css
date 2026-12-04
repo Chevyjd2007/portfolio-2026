@@ -137,17 +137,17 @@ html.is-loading { overflow: hidden; }
   width: var(--stage-w);
   will-change: transform;
 }
-.lens--red {
+.lens--primary {
   width: 30vw;
   height: 30vw;
-  background: rgba(255, 75, 43, 0.14);
+  background: color-mix(in srgb, var(--red) 14%, transparent);
   color: var(--red);
 }
-.lens--yellow {
+.lens--secondary {
   width: 15vw;
   height: 15vw;
-  background: rgba(255, 212, 59, 0.4);
-  color: var(--yellow);
+  background: color-mix(in srgb, var(--blue) 30%, transparent);
+  color: var(--blue);
 }
 
 /* Stickers */
@@ -166,7 +166,7 @@ html.is-loading { overflow: hidden; }
 
 .stk--dress { left: 42%; top: 47%; width: clamp(6.5rem, 11vw, 12rem); }
 .stk--needle { right: 3%; top: 15%; width: clamp(10rem, 18vw, 19rem); }
-.stk--flower { right: 27%; top: 16%; width: clamp(4rem, 7vw, 8rem); }
+.stk--scissors { right: 25%; top: 13%; width: clamp(6rem, 11vw, 12rem); }
 .stk--half { left: 2.5%; top: 64%; width: clamp(5rem, 9.5vw, 10.5rem); }
 .stk--pill { left: 33%; top: 15%; }
 .stk--squiggle { right: 3%; top: 57%; width: clamp(5rem, 9vw, 10rem); }
@@ -274,7 +274,7 @@ html.is-loading { overflow: hidden; }
   .hero__stickers { position: relative; inset: auto; flex: none; height: 54vw; }
   .stk--dress { left: 3%; top: 0; width: 22vw; }
   .stk--needle { right: 1%; top: 0; width: 38vw; }
-  .stk--flower { left: 40%; top: 42%; width: 19vw; }
+  .stk--scissors { left: 36%; top: 26%; width: 21vw; }
   .stk--half { left: 3%; top: 68%; width: 24vw; }
   .stk--pill { left: auto; right: 4%; top: 72%; }
   .stk--squiggle, .stk--asterisk { display: none; }

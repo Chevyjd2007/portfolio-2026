@@ -5,19 +5,37 @@ import { registerAmbient } from '../lib/perf';
 import Reveal from '../components/Reveal';
 import Button from '../components/Button';
 
+// const QUOTES = [
+//   {
+//     text: 'Victoria doesn’t just make things beautiful — she makes them make sense. Our support tickets halved and people started sending screenshots of the app to their friends.',
+//     name: 'Elena Park',
+//     role: 'Chief Product Officer, Lumen',
+//   },
+//   {
+//     text: 'The rare designer who can lead a boardroom, a research session and a code review in the same afternoon — and leave all three better off.',
+//     name: 'Jonas Weber',
+//     role: 'VP Engineering, Atlas Group',
+//   },
+//   {
+//     text: 'Our rebrand became the thing customers mention first. Real craft, real generosity, and the best-looking coffee bag in the shop.',
+//     name: 'Priya Nair',
+//     role: 'Founder, Oru Coffee',
+//   },
+// ];
+
 const QUOTES = [
   {
-    text: 'Victoria doesn’t just make things beautiful — she makes them make sense. Our support tickets halved and people started sending screenshots of the app to their friends.',
+    text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
     name: 'Elena Park',
     role: 'Chief Product Officer, Lumen',
   },
   {
-    text: 'The rare designer who can lead a boardroom, a research session and a code review in the same afternoon — and leave all three better off.',
+    text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. ',
     name: 'Jonas Weber',
     role: 'VP Engineering, Atlas Group',
   },
   {
-    text: 'Our rebrand became the thing customers mention first. Real craft, real generosity, and the best-looking coffee bag in the shop.',
+    text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. ',
     name: 'Priya Nair',
     role: 'Founder, Oru Coffee',
   },
@@ -85,7 +103,7 @@ export default function Testimonials() {
 
       <h2 className="sr-only">Kind words</h2>
       <div className="tm__top">
-        <Reveal as="p" className="label">(05) — Kind words</Reveal>
+        <Reveal as="p" className="label">(04) — Kind words</Reveal>
         <p className="label tm__count" aria-hidden="true">{pad(idx + 1)} / {pad(QUOTES.length)}</p>
       </div>
 

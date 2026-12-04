@@ -3,7 +3,7 @@ import { gsap, useGSAP, ScrollTrigger, Draggable, InertiaPlugin } from '../lib/g
 import { reducedMotion } from '../lib/motion';
 import { registerAmbient } from '../lib/perf';
 import Button from '../components/Button';
-import { Dress, Needle, Flower, HalfDisc, Pill, Squiggle, Asterisk } from '../components/stickers';
+import { Dress, Needle, Scissors, HalfDisc, Pill, Squiggle, Asterisk } from '../components/stickers';
 
 function Name() {
   return (
@@ -22,7 +22,7 @@ function Name() {
 const STICKERS = [
   { id: 'dress', depth: 26, anim: '', node: <Dress /> },
   { id: 'needle', depth: 38, anim: 'sway', node: <Needle /> },
-  { id: 'flower', depth: 18, anim: '', node: <Flower /> },
+  { id: 'scissors', depth: 18, anim: '', node: <Scissors /> },
   { id: 'half', depth: 32, anim: '', node: <HalfDisc /> },
   { id: 'pill', depth: 44, anim: '', node: <Pill /> },
   { id: 'squiggle', depth: 14, anim: '', node: <Squiggle /> },
@@ -243,6 +243,8 @@ export default function Hero({ ready }: { ready: boolean }) {
       if (!reduced) {
         amb.push(
           registerAmbient(gsap.fromTo('[data-anim="swing"]', { rotate: -6 }, { rotate: 6, duration: 2.1, ease: 'sine.inOut', yoyo: true, repeat: -1, svgOrigin: '60 24' })),
+          registerAmbient(gsap.fromTo('[data-anim="snip-a"]', { rotate: 5 }, { rotate: -4, duration: 0.7, ease: 'sine.inOut', yoyo: true, repeat: -1, repeatDelay: 1.6, svgOrigin: '70 72' })),
+          registerAmbient(gsap.fromTo('[data-anim="snip-b"]', { rotate: -5 }, { rotate: 4, duration: 0.7, ease: 'sine.inOut', yoyo: true, repeat: -1, repeatDelay: 1.6, svgOrigin: '70 72' })),
           registerAmbient(gsap.fromTo('[data-anim="sway"]', { rotate: -5, y: -3 }, { rotate: 5, y: 3, duration: 2.4, ease: 'sine.inOut', yoyo: true, repeat: -1, transformOrigin: '0% 70%' })),
           registerAmbient(gsap.to('[data-anim="spin"]', { rotate: 360, duration: 16, ease: 'none', repeat: -1, transformOrigin: '50% 50%' })),
           registerAmbient(gsap.to('[data-anim="spin-slow"]', { rotate: 360, duration: 26, ease: 'none', repeat: -1, svgOrigin: '60 60' })),
@@ -316,12 +318,12 @@ export default function Hero({ ready }: { ready: boolean }) {
         <h1 className="hero__name" aria-label="Maya Laurent">
           <Name />
         </h1>
-        <div className="lens lens--red" aria-hidden="true">
+        {/* <div className="lens lens--primary" aria-hidden="true">
           <div className="lens__copy"><Name /></div>
         </div>
-        <div className="lens lens--yellow" aria-hidden="true">
+        <div className="lens lens--secondary" aria-hidden="true">
           <div className="lens__copy"><Name /></div>
-        </div>
+        </div> */}
       </div>
 
       <div className="hero__stickers" aria-hidden="true">
@@ -336,11 +338,17 @@ export default function Hero({ ready }: { ready: boolean }) {
 
       <div className="hero__bottom">
         <p className="hero__lead">
-          Independent <em>designer</em> &amp; art director. I shape identities, interfaces and the odd weird poster for brave teams.
+          Experience <em>designer</em> creating thoughtful, expressive pieces from first sketch to final stitch.
         </p>
         <div ref={zone} className="magnet">
           <div>
-            <Button href="#work" label="See selected work" arrow="down" variant="solid" />
+            <Button
+              href={`${import.meta.env.BASE_URL}VKey_resume%2010.26.pdf`}
+              download="VKey_resume 10.26.pdf"
+              label="See My Resume"
+              arrow="down"
+              variant="solid"
+            />
           </div>
         </div>
         <span className="hero__cue label" aria-hidden="true">

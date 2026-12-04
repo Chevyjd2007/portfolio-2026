@@ -7,24 +7,17 @@ import Chip, { type ChipKind } from '../components/chips';
 type Tok = { w: string; cls?: string } | { chip: ChipKind };
 
 const STATEMENT: Tok[] = [
-  ...'Hi, I’m Victoria — a designer who believes the best work feels'.split(' ').map((w) => ({ w })),
+  ...'Hi, I’m Victoria — a fashion designer drawn to the stories clothes can tell.'.split(' ').map((w) => ({ w })),
   { chip: 'burst' },
-  { w: 'inevitable.', cls: 'st--red' },
-  ...'For nine years I’ve helped founders, studios and cultural institutions'.split(' ').map((w) => ({ w })),
+  ...'I shape ideas through thoughtful silhouettes,'.split(' ').map((w) => ({ w })),
   { chip: 'half' },
-  { w: 'find' },
-  { w: 'their' },
-  { w: 'voice', cls: 'st--it' },
-  { w: '—' },
-  ...'then given it a shape: identities, interfaces and the occasional'.split(' ').map((w) => ({ w })),
+  ...'tactile fabrics and'.split(' ').map((w) => ({ w })),
   { chip: 'flower' },
-  { w: 'weird', cls: 'st--blue' },
-  { w: 'poster.' },
+  ...'a playful eye for detail.'.split(' ').map((w) => ({ w })),
 ];
 
 const FULL =
-  'Hi, I’m Victoria — a designer who believes the best work feels inevitable. For nine years I’ve helped founders, studios and cultural institutions find their voice — then given it a shape: identities, interfaces and the occasional weird poster.';
-
+  'Hi, I’m Victoria — a fashion designer drawn to the stories clothes can tell. I shape ideas through thoughtful silhouettes, tactile fabrics and a playful eye for detail.';
 const FACTS = [
   { n: 9, plus: true, label: 'Years in the studio' },
   { n: 63, plus: false, label: 'Projects shipped' },

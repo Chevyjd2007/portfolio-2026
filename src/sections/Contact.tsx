@@ -9,12 +9,12 @@ import Roll from '../components/Roll';
 import Arrow from '../components/Arrow';
 import { Flower, Asterisk } from '../components/stickers';
 
-const EMAIL = 'hello@victoriakey.studio';
+const EMAIL = 'keyva0@gmail.com';
 const SOCIAL = [
-  ['Instagram', 'https://instagram.com/'],
-  ['Dribbble', 'https://dribbble.com/'],
-  ['Behance', 'https://behance.net/'],
-  ['LinkedIn', 'https://linkedin.com/'],
+  ['Instagram', 'https://instagram.com/withwhat.eyes'],
+  // ['Dribbble', 'https://dribbble.com/'],
+  // ['Behance', 'https://behance.net/'],
+  ['LinkedIn', 'https://linkedin.com/in/victoria-key-59992a137/'],
 ];
 
 export default function Contact() {

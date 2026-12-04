@@ -4,12 +4,12 @@
   --cream: #f4eee2;
   --muted: #6d665b;
 
-  --red: #ff4b2b;
-  --blue: #3347ff;
-  --yellow: #ffd43b;
+  --red: #9a2f3f;
+  --blue: #5b81d2;
+  --yellow: #303d55;
   --pink: #ffa9cc;
   --green: #0f5c48;
-  --orange: #ff7a2f;
+  --orange: #a595b4;
   --sky: #cfe0ff;
   --mint: #bfe8d4;
 
@@ -360,7 +360,7 @@ main:focus { outline: none; }
 /* Light mode: watchdog or ?lite */
 html.lite .grain, html.lite .cursor { display: none; }
 html.lite.has-cursor, html.lite.has-cursor * { cursor: auto !important; }
-html.lite .lens--yellow { display: none; }
+html.lite .lens--secondary { display: none; }
 html.lite .panel__frame, html.lite .cs__poster, html.lite .cs__crop, html.lite .atile,
 html.lite .polaroid, html.lite .pill-sticker { box-shadow: none; }
 html.lite .stk__drag.is-dragging { filter: none; }

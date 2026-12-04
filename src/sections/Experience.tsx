@@ -56,8 +56,8 @@ export default function Experience() {
                 <div className="svc__inner">
                   <dl className="svc__meta">
                     <div>
-                      <dt className="label">Company</dt>
-                      <dd>{r.company}</dd>
+                      <dt className="label">Team</dt>
+                      <dd>{r.team}</dd>
                     </div>
                     <div>
                       <dt className="label">When</dt>

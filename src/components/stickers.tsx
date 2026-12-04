@@ -67,6 +67,52 @@ export function Flower() {
   );
 }
 
+export function Scissors() {
+  // Two crossing blades pivoting at (70,72); one red ring handle, one blue.
+  const poly = (pts: number[][]) => pts.map((p) => p.join(',')).join(' ');
+  const blade = (s: 1 | -1) => {
+    const tip = [70 + s * 26, 6];
+    const piv = [70, 72];
+    const end = [70 - s * 17, 108];
+    const nx = (a: number[], b: number[], w: number) => {
+      const dx = b[0] - a[0];
+      const dy = b[1] - a[1];
+      const l = Math.hypot(dx, dy);
+      return [(-dy / l) * w, (dx / l) * w];
+    };
+    const n1 = nx(tip, piv, 7);
+    const n2 = nx(piv, end, 5);
+    return poly([
+      tip,
+      [piv[0] + n1[0], piv[1] + n1[1]],
+      [end[0] + n2[0], end[1] + n2[1]],
+      [end[0] - n2[0], end[1] - n2[1]],
+      [piv[0] - n1[0], piv[1] - n1[1]],
+    ]);
+  };
+  const half = (s: 1 | -1, ring: string, anim: string) => (
+    <g data-anim={anim}>
+      <polygon points={blade(s)} fill={CREAM} stroke={INK} strokeWidth="2.4" strokeLinejoin="round" />
+      <circle cx={70 - s * 26} cy="122" r="17" fill={ring} stroke={INK} strokeWidth="2.6" />
+      <circle cx={70 - s * 26} cy="122" r="7.5" fill="var(--paper)" stroke={INK} strokeWidth="2.2" />
+    </g>
+  );
+  return (
+    <svg viewBox="0 0 140 146" aria-hidden="true">
+      <g transform="translate(5 5)" opacity="1" fill={INK}>
+        <polygon points={blade(1)} />
+        <polygon points={blade(-1)} />
+        <circle cx="44" cy="122" r="17" />
+        <circle cx="96" cy="122" r="17" />
+      </g>
+      {half(1, 'var(--red)', 'snip-a')}
+      {half(-1, 'var(--blue)', 'snip-b')}
+      <circle cx="70" cy="72" r="5.5" fill={INK} />
+      <circle cx="70" cy="72" r="1.8" fill={CREAM} />
+    </svg>
+  );
+}
+
 export function HalfDisc() {
   return (
     <svg viewBox="0 0 150 84" aria-hidden="true">
