@@ -1,5 +1,3 @@
-# Maya Laurent — portfolio (placeholder content)
-
 Vite + React + TypeScript, GSAP 3.13 (ScrollTrigger, Draggable, Inertia) and Lenis.
 
 ```

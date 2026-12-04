@@ -78,7 +78,7 @@ export const ROLES: Role[] = [
     ],
     tags: ['Sleepwear', "Boys' apparel", 'Events', 'Technical sketching', 'Line sheets', 'Sampling'],
     c: 'var(--yellow)',
-    t: 'var(--fixed-cream)',
+    t: 'var(--fixed-ink)',
   },
   {
     company: "Carter's",
