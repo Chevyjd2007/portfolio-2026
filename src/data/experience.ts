@@ -36,7 +36,7 @@ export const ROLES: Role[] = [
     ],
     tags: ['Sleepwear', 'Toddler', 'Baby', 'Color stories', 'Miro', 'Raspberry AI'],
     c: 'var(--red)',
-    t: 'var(--fixed-ink)',
+    t: 'var(--fixed-cream)',
   },
   {
     company: "Carter's",
@@ -137,7 +137,7 @@ export const ROLES: Role[] = [
     ],
     tags: ['Total tops', 'Tech packs', 'CAD dolls', 'Embellishment', 'Vendor communication'],
     c: 'var(--red)',
-    t: 'var(--fixed-ink)',
+    t: 'var(--fixed-cream)',
   },
 ];
 
